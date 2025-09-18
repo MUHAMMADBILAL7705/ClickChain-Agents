@@ -4,6 +4,7 @@ import { useState } from "react"
 import SidebarNavigation from "@/components/layout/sidebar-navigation"
 import DashboardHome from "@/components/dashboard/dashboard-home"
 import IssuesQueue from "@/components/issues/issues-queue"
+import TimeTrackerAgent from "@/components/time-tracker/time-tracker-agent"
 import AgentWidgets from "@/components/widgets/agent-widgets"
 import TrainingConsole from "@/components/training/training-console"
 import RecentActivity from "@/components/recent-activity"
@@ -22,6 +23,8 @@ export default function PayFlowDashboard() {
         return <DashboardHome />
       case "issues":
         return <IssuesQueue />
+      case "time-tracker":
+        return <TimeTrackerAgent />
       case "logs":
         return <RecentActivity />
       case "widgets":

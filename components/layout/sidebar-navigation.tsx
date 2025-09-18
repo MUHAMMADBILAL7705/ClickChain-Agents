@@ -6,7 +6,7 @@ import { useState, useEffect } from "react"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { Home, AlertTriangle, FileText, Bot, GraduationCap, ChevronLeft, ChevronRight, X } from "lucide-react"
+import { Home, AlertTriangle, FileText, Bot, GraduationCap, Clock, ChevronLeft, ChevronRight, X } from "lucide-react"
 
 interface NavigationItem {
   id: string
@@ -60,6 +60,12 @@ export default function SidebarNavigation({
       icon: AlertTriangle,
       badge: 12,
       active: activeSection === "issues",
+    },
+    {
+      id: "time-tracker",
+      label: "Time Tracker Agent",
+      icon: Clock,
+      active: activeSection === "time-tracker",
     },
     {
       id: "logs",
